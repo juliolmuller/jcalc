@@ -6,7 +6,8 @@
   <a href="#trophy-lessons-learned">Lessons Learned</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#rocket-technologies--resources">Technologies</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#hammer-setting-up-the-environment">Environment Setup</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#zap-features-implementations">Features</a>
+  <a href="#zap-features-implementations">Features</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#memo-credits--licenses">Credits</a>
 </p>
 
 <p align="center">
@@ -71,3 +72,12 @@ $ npm run build   # Build files for production
   - `Backspace` to CE (clear current entry)
   - `Escape` to AC (clear all operation)
 - [x] BUild bundle with Webpack;
+
+## :memo: Credits & Licenses
+
+The jCalc source code is licensed under the [MIT License](./LICENSE).
+
+The display uses the **Digital-7** font by Sizenko Alexander (Style-7), which is
+not covered by the MIT License. It is freeware for personal use and for freeware
+software with credit to its author; commercial use requires the author's
+permission. See [NOTICE.md](./NOTICE.md) for details.
